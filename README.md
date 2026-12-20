@@ -1,2 +1,37 @@
-# Demyan-Music
-Android music player built with Jetpack Compose, Media3 &amp; PRO Equalizer
+# 🎵 Demyan Music
+
+Стильный и функциональный музыкальный плеер для Android в чёрно-золотой теме, созданный на **Jetpack Compose** и **Media3 (ExoPlayer)**.
+
+---
+
+## ✨ Возможности
+
+- **Фоновое воспроизведение** — стабильная работа через `Media3` и `MediaSessionService` с управлением в шторке уведомлений и на экране блокировки.
+- **PRO-эквалайзер** — живая золотая кривая АЧХ, настройка полос частот, встроенные пресеты, **Bass Boost** (0–100%) и **Preamp** (усиление до +12 dB).
+- **Сохранение настроек** — плейлист и параметры эквалайзера сохраняются между запусками приложения.
+- **Современный интерфейс** — Jetpack Compose, анимированный морфинг-визуализатор и волновой ползунок прогресса.
+- **Фирменный брендинг** — кастомная векторная адаптивная иконка в чёрно-золотом стиле (`Demyan Music`).
+
+---
+
+## 🛠️ Стек технологий
+
+- **Kotlin**
+- **Jetpack Compose**
+- **Media3 (ExoPlayer / MediaSession)**
+- **Android AudioFX** (`Equalizer`, `BassBoost`, `LoudnessEnhancer`)
+- **Vector Drawables** (адаптивная иконка)
+
+---
+
+## 📲 Установка
+
+1. Перейдите в раздел **[Releases](../../releases)**.
+2. Скачайте актуальный файл `DemyanMusic-v1.0.apk`.
+3. Установите APK на ваше Android-устройство.
+
+---
+
+<p align="center">
+  <b>Powered by Demyan & ✦Gemini</b>
+</p>
