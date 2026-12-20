@@ -1,6 +1,16 @@
+<div align="center">
+
 # 🎵 Demyan Music
 
+![Release](https://img.shields.io/badge/RELEASE-V1.0-FFDD00?style=for-the-badge&labelColor=000000)
+![Platform](https://img.shields.io/badge/PLATFORM-ANDROID-FFDD00?style=for-the-badge&logo=android&logoColor=FFDD00&labelColor=000000)
+![Kotlin](https://img.shields.io/badge/KOTLIN-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/JETPACK_COMPOSE-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Media3](https://img.shields.io/badge/MEDIA3-EXOPLAYER-FFDD00?style=for-the-badge&labelColor=000000)
+
 Стильный и функциональный музыкальный плеер для Android в чёрно-золотой теме, созданный на **Jetpack Compose** и **Media3 (ExoPlayer)**.
+
+</div>
 
 ---
 
